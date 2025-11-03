@@ -1,0 +1,14 @@
+[project]
+name = "embedding-playground"
+version = "0.1.0"
+description = "Embedding Playground (Streamlit app)"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.3.2",
+    "openai>=1.99.6",
+    "pandas>=2.3.1",
+    "plotly>=6.2.0",
+    "python-dotenv>=1.1.1",
+    "scikit-learn>=1.7.1",
+    "streamlit>=1.48.0",
+]
